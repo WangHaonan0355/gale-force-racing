@@ -1,0 +1,1 @@
+{"name":"galeforce-lib","private":true,"dependencies":{"@esbuild/win32-x64":"0.21.5","@gltf-transform/core":"^3.10.1","@gltf-transform/extensions":"^3.10.1","@gltf-transform/functions":"^3.10.1","draco3dgltf":"^1.5.9","esbuild":"0.21.5","three":"0.159.0"}}

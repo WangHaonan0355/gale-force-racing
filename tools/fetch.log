@@ -1,0 +1,20 @@
+tex grass aerial_grass_rock
+tex forest brown_mud_leaves_01
+tex sand aerial_sand
+tex snow snow_02
+tex rock rock_face_03
+tex volcano rock_face_03
+tex asphalt asphalt_02
+tex concrete brushed_concrete
+tex gravel bicolour_gravel
+tex brick brick_wall_001
+hdr day kloofendal_48d_partly_cloudy_puresky
+hdr dusk belfast_sunset_puresky
+hdr night moonlit_golf
+model fir_tree_01
+model island_tree_01
+model coast_rocks_02
+model concrete_road_barrier
+model grass_medium_01
+NO MODEL barrel_01
+NO MODEL rock_05
